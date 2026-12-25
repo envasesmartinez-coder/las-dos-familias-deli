@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es" data-raiz="">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mi pedido | Las Dos Familias Deli</title><meta name="description" content="Arma tu pedido para recoger o a domicilio y mándalo por WhatsApp.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://envasesmartinez-coder.github.io/las-dos-familias-deli/pedido.html"><link rel="alternate" hreflang="es" href="https://envasesmartinez-coder.github.io/las-dos-familias-deli/pedido.html"><link rel="alternate" hreflang="en" href="https://envasesmartinez-coder.github.io/las-dos-familias-deli/en/pedido.html"><link rel="alternate" hreflang="x-default" href="https://envasesmartinez-coder.github.io/las-dos-familias-deli/pedido.html"><meta property="og:url" content="https://envasesmartinez-coder.github.io/las-dos-familias-deli/pedido.html"><meta property="og:image" content="https://envasesmartinez-coder.github.io/las-dos-familias-deli/assets/img/compartir.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:type" content="restaurant"><meta property="og:title" content="Mi pedido | Las Dos Familias Deli"><meta property="og:description" content="Arma tu pedido para recoger o a domicilio y mándalo por WhatsApp."><meta property="og:locale" content="es_US"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12100D"><link rel="icon" href="assets/img/icono-64.png"><link rel="apple-touch-icon" href="assets/img/icono-180.png">
+<link rel="preload" href="assets/fonts/BagelFatOne-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v=2">
+<script defer src="assets/js/menu.js?v=2"></script>
+<script defer src="assets/js/site.js?v=2"></script>
+
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="cabeza"><div class="cabeza-in ancho">
+<a class="marca" href="index.html" aria-label="Las Dos Familias Deli, inicio"><img src="assets/img/logo-las-dos-familias.webp" alt="Las Dos Familias Deli" width="1078" height="402" ></a>
+<nav class="nav" aria-label="Principal"><a href="menu.html">Menú</a><a href="eventos.html">Pedidos grandes</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a></nav>
+<a class="idioma" href="en/pedido.html" lang="en" hreflang="en" aria-label="View in English">EN</a>
+<a class="boton boton-pedir" href="pedido.html">Pedir <span class="cuenta" hidden>0</span></a>
+<button type="button" class="abrir" id="abrir-menu" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+<div class="menu-movil oscuro" id="menu-movil" role="dialog" aria-modal="true" aria-label="Navegación">
+<div class="menu-movil-arriba"><img src="assets/img/logo-las-dos-familias.webp" alt="Las Dos Familias Deli" width="1078" height="402" ><button type="button" class="abrir" id="cerrar-menu" aria-label="Cerrar menú"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<nav aria-label="Celular"><a href="index.html">Inicio</a><a href="menu.html">Menú</a><a href="eventos.html">Pedidos grandes</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a><a href="pedido.html" aria-current="page">Mi pedido</a></nav>
+<p class="datos">1858 Bath Ave, Brooklyn, NY 11214<br><a href="tel:+13473126851">347-312-6851</a></p></div>
+<main id="contenido"><div class="franja"><div class="ancho"><h1>Mi pedido</h1><p class="entrada">Revisa, elige cómo lo recibes y mándalo por WhatsApp.</p></div></div>
+<div class="ancho seccion" style="padding-top:clamp(32px,4vw,64px)"><div id="pedido-vacio" class="vacio"><h2>Todavía no hay platillos</h2><p class="entrada" style="margin-inline:auto">Agrega algo del menú y aquí verás tu total.</p><a class="boton boton-pedir" href="menu.html" style="margin-top:26px">Ver el menú</a></div>
+<form id="form-pedido" novalidate><div class="pedido" id="pedido-lleno" hidden><div><ul id="renglones" class="punteado"></ul><p style="margin:10px 0 34px"><a class="texto-enlace" href="menu.html">Agregar más platillos</a></p>
+<div class="formulario"><fieldset class="campo"><legend class="solo-lector">Entrega</legend><div class="dos"><label><input type="radio" name="entrega" value="recoger" checked><span>Paso a recoger</span></label><label><input type="radio" name="entrega" value="domicilio"><span>A domicilio</span></label></div></fieldset><div id="zona-domicilio" class="formulario" hidden><div class="campo"><label for="direccion">Dirección</label><input type="text" id="direccion" maxlength="160" autocomplete="street-address"></div><div class="campo"><label for="referencia">Referencia (opcional)</label><input type="text" id="referencia" maxlength="160" placeholder="Apartamento, timbre, entre qué calles"></div></div>
+<div class="pares"><div class="campo"><label for="nombre">Nombre</label><input type="text" id="nombre" maxlength="80" autocomplete="name"></div><div class="campo"><label for="tel">Teléfono (opcional)</label><input type="tel" id="tel" maxlength="24" autocomplete="tel"></div></div>
+<div id="pagos"></div><div class="campo"><label for="notas">Notas (opcional)</label><textarea id="notas" maxlength="400" placeholder="Salsa verde o roja, sin cebolla, alergias"></textarea></div></div></div>
+<aside class="resumen" aria-label="Resumen"><div class="total"><span>Total</span><output id="total">$0.00</output></div><p>Suma de los precios del menú. El deli te confirma impuestos, envío y forma de pago.</p><p class="aviso" id="por-confirmar" hidden></p><p class="aviso malo" id="aviso-minimo" role="status" hidden></p><p class="aviso" id="fuera" hidden></p>
+<button type="submit" class="boton boton-pedir" id="enviar"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8.4 19z"/><path d="M9 9.2c0 3 2.8 5.8 5.8 5.8l1-1.6-2-1.2-1 .8c-.9-.4-1.700-1.200-2-2l.8-1-1.200-2z"/></svg><b>Enviar pedido por WhatsApp</b></button><a class="boton boton-linea" href="tel:+13473126851"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.500h3l1.500 4.500-2 1.500a12 12 0 0 0 6 6l1.500-2 4.500 1.500v3a2 2 0 0 1-2.200 2A17 17 0 0 1 4 5.700 2 2 0 0 1 6 3.500z"/></svg>Prefiero llamar</a><button type="button" class="texto-enlace" id="copiar" style="text-decoration:underline;justify-content:center"><b>Copiar el pedido</b></button><p>Nunca te pediremos datos de tarjeta en este sitio.</p></aside></div></form></div></main>
+<footer class="pie"><div class="ancho"><div class="pie-in">
+<div><img src="assets/img/logo-las-dos-familias.webp" alt="Las Dos Familias Deli" width="1078" height="402" loading="lazy"></div>
+<div><h2>Horario</h2><p>Lunes a jueves<br>10:00 AM – 10:30 PM</p><p style="margin-top:10px">Viernes a domingo<br>10:00 AM – 11:30 PM</p></div>
+<div><h2>Contacto</h2><p>1858 Bath Ave<br>Brooklyn, NY 11214</p><ul><li><a href="tel:+13473126851">347-312-6851</a></li><li><a href="tel:+17185133230">718-513-3230</a></li></ul></div>
+<div><h2>Legal</h2><ul><li><a href="aviso-de-privacidad.html">Privacidad</a></li><li><a href="aviso-legal.html">Aviso legal</a></li><li><button type="button" data-cambiar-cookies style="min-height:46px">Cambiar cookies</button></li></ul></div>
+</div><div class="pie-abajo"><span>© <span data-anio>2026</span> Las Dos Familias Deli</span><span>Sitio por NexoraLabs</span></div></div></footer>
+<div class="barra"><a class="boton boton-pedir" id="barra-pedir" data-wa href="pedido.html" rel="noopener"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8.4 19z"/><path d="M9 9.2c0 3 2.8 5.8 5.8 5.8l1-1.6-2-1.2-1 .8c-.9-.4-1.700-1.200-2-2l.8-1-1.200-2z"/></svg><b>Pedir por WhatsApp</b> <span class="cuenta" hidden>0</span></a><a class="boton boton-linea" href="tel:+13473126851"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.500h3l1.500 4.500-2 1.500a12 12 0 0 0 6 6l1.500-2 4.500 1.500v3a2 2 0 0 1-2.200 2A17 17 0 0 1 4 5.700 2 2 0 0 1 6 3.500z"/></svg>Llamar</a></div>
+<div class="cookies" id="cookies" role="region" aria-label="Cookies" hidden><p>El mapa es de Google y usa cookies. Solo se carga si aceptas. <a href="aviso-de-privacidad.html">Más información</a></p><div><button type="button" class="boton boton-linea" data-cookies="no">Rechazar</button><button type="button" class="boton boton-linea" data-cookies="si">Aceptar</button></div></div>
+<p class="solo-lector" id="voz" aria-live="polite"></p>
+</body>
+</html>

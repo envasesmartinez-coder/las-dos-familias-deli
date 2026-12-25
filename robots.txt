@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://envasesmartinez-coder.github.io/las-dos-familias-deli/sitemap.xml
